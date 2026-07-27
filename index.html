@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Intermediate HTML, CSS, and JavaScript Project</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="brand">
+      <span class="logo">Apex</span>
+      <div>
+        <h1>Intermediate Web Skills</h1>
+        <p>Contact form, responsive layout, and dynamic DOM interaction</p>
+      </div>
+    </div>
+    <nav class="site-nav">
+      <a href="#contact">Contact</a>
+      <a href="#todo">To-Do</a>
+      <a href="#features">Features</a>
+    </nav>
+  </header>
+
+  <main class="page-grid">
+    <section class="hero card" id="features">
+      <h2>Build a responsive page with validation and interactivity</h2>
+      <p>
+        This page includes a styled contact form, JavaScript validation, responsive layout using Flexbox and CSS Grid,
+        and a dynamic to-do list where users can add or remove tasks.
+      </p>
+      <div class="feature-list">
+        <div>
+          <h3>Contact Form</h3>
+          <p>Input fields for name, email, subject, and message.</p>
+        </div>
+        <div>
+          <h3>Form Validation</h3>
+          <p>JavaScript ensures required fields are filled and email format is correct.</p>
+        </div>
+        <div>
+          <h3>Responsive Layout</h3>
+          <p>Flexbox is used for navigation and page header; CSS Grid adapts content areas.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="contact card" id="contact">
+      <h2>Contact Form</h2>
+      <form id="contactForm" novalidate>
+        <label for="name">Full Name</label>
+        <input type="text" id="name" name="name" placeholder="Enter your full name" required />
+
+        <label for="email">Email Address</label>
+        <input type="email" id="email" name="email" placeholder="you@example.com" required />
+
+        <label for="subject">Subject</label>
+        <input type="text" id="subject" name="subject" placeholder="What is this about?" required />
+
+        <label for="message">Message</label>
+        <textarea id="message" name="message" rows="5" placeholder="Write your message here..." required></textarea>
+
+        <div class="form-actions">
+          <button type="submit">Send Message</button>
+          <button type="reset" class="secondary">Clear</button>
+        </div>
+
+        <p class="form-feedback" id="formFeedback"></p>
+      </form>
+    </section>
+
+    <section class="todo card" id="todo">
+      <h2>Dynamic To-Do List</h2>
+      <form id="todoForm" class="todo-form">
+        <input type="text" id="todoInput" placeholder="Add a new task" required />
+        <button type="submit">Add Task</button>
+      </form>
+      <ul class="todo-list" id="todoList"></ul>
+      <p class="hint">Click the trash icon to remove a task.</p>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>Created for intermediate HTML, CSS, and JavaScript practice.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
